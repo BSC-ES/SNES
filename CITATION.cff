@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+message: "If you use SNES, please cite it using the metadata in this file."
+title: "SNES - Standard NES post-procES"
+authors:
+  - family-names: Tena
+    given-names: Carles
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    orcid: "https://orcid.org/0000-0002-5768-6758"
+
+  - family-names: Serrano
+    given-names: Paula
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    orcid: "https://orcid.org/0009-0000-2904-5446"
+
+  - family-names: Rizza
+    given-names: Luca
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    orcid: "https://orcid.org/0009-0009-5105-9129"
+
+  - family-names: "Vilanova Cortezón"
+    given-names: Alba
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    orcid: "https://orcid.org/0000-0001-8059-2285"
+
+  - family-names: "García"
+    given-names: Alejandro
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    orcid: "https://orcid.org/0009-0007-3455-3374"
+
+version: "1.1.13"
+date-released: "2026-12-02"
+url: "https://github.com/BSC-ES/SNES"
+doi: "10.5281/zenodo.24744994"
+license: "Apache-2.0"
+abstract: >-
+  SNES (Standard NES post-procES) is a Python tool for post-processing MONARCH
+  model output and ES archive datasets using NES (NetCDF for Earth Science).
+  Its configuration-driven workflows support temporal processing, vertical
+  and horizontal interpolation, and other transformations used in atmospheric
+  composition applications. SNES is developed by the Barcelona Supercomputing
+  Center's Earth Sciences Department and is distributed under the Apache
+  License 2.0.
+keywords:
+  - "Atmospheric composition"
+  - "MONARCH"
+  - "NES"
+  - "NetCDF"
+  - "Python"
+references:
+  - type: software
+    title: "NES - NetCDF for Earth Science"
+    doi: "10.5281/zenodo.24716144"
+    authors:
+      - family-names: Tena
+        given-names: Carles
+        affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+        orcid: "https://orcid.org/0000-0002-5768-6758"
+      - family-names: Gehlen
+        given-names: Johanna
+        affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+        orcid: "https://orcid.org/0009-0000-8323-9997"
+      - family-names: Rizza
+        given-names: Luca
+        affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+        orcid: "https://orcid.org/0009-0009-5105-9129"
+      - family-names: "Vilanova Cortezón"
+        given-names: Alba
+        affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+        orcid: "https://orcid.org/0000-0001-8059-2285"
+      - family-names: "Piñero-Megías"
+        given-names: Carmen
+        affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+        orcid: "https://orcid.org/0009-0001-6737-0407"
+    repository-code: "https://github.com/BSC-ES/NES"
